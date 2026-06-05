@@ -1,5 +1,7 @@
 # 📡 RAG Telecom Customer Support Chatbot
 
+[![Streamlit App](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://rag-telecom-chatbot-ezbqwwqwuiuqcmsdcyazsy.streamlit.app/)
+
 An advanced, Retrieval-Augmented Generation (RAG) customer care chatbot tailored for telecom support. It answers complex user queries about mobile connectivity, billing, SIM activation, and international roaming by dynamically retrieving context from three distinct knowledge sources and generating precise responses using **Qwen-3-32B** via the high-performance **Groq API**.
 
 ---
